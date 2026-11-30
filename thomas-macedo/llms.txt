@@ -128,6 +128,7 @@
 - [Agentes de IA para e-commerce: como recuperar vendas perdidas](https://www.thomas-macedo.com/artigos/agentes-de-ia-para-ecommerce-recuperar-vendas.html): Como agentes de IA recuperam carrinho abandonado, reengajam clientes e aumentam a recompra no e-commerce. Guia prático por Thomas Macedo.
 
 ## Atendimento X1 e vendas no WhatsApp com IA
+- [O que é venda no X1 e por que ela converte mais que a página de vendas](https://www.thomas-macedo.com/artigos/o-que-e-venda-no-x1.html): Venda no X1 é a venda fechada na conversa um a um, quase sempre no WhatsApp. Entenda por que ela converte mais que a página de vendas, quando usar cada uma e como escalar o X1 com agentes de IA.
 - [Agente de IA para agendamento: como preencher a agenda e reduzir faltas no WhatsApp](https://www.thomas-macedo.com/artigos/agente-de-ia-para-agendamento.html): Um agente de IA para agendamento conversa no WhatsApp, consulta a agenda real, marca, remarca e confirma horários sozinho. Veja como funciona, o que integrar e onde ele não deve decidir.
 - [Agente de voz com IA: como funciona o atendimento por telefone feito por inteligência artificial](https://www.thomas-macedo.com/artigos/agente-de-voz-com-ia.html): Um agente de voz com IA é um sistema que atende e faz ligações telefônicas falando como uma pessoa, entende o cliente e age nos sistemas da empresa. Veja como funciona, onde vale e quando ainda não…
 - [Handoff humano em agentes de IA: quando o agente deve passar para uma pessoa](https://www.thomas-macedo.com/artigos/handoff-humano-em-agentes-de-ia.html): Handoff é a passagem da conversa do agente de IA para um humano. Veja os gatilhos certos, como configurar o transbordo sem perder o cliente e por que quem não define isso perde venda.
@@ -152,6 +153,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [O que é venda no X1 e por que ela converte mais que a página de vendas](https://www.thomas-macedo.com/artigos/o-que-e-venda-no-x1.html): Venda no X1 é a venda fechada na conversa um a um, quase sempre no WhatsApp. Entenda por que ela converte mais que a página de vendas, quando usar cada uma e como escalar o X1 com agentes de IA.
 - [Como lançar uma marca de cosméticos do zero: fabricante, registro e primeiro lote](https://www.thomas-macedo.com/artigos/como-lancar-marca-de-cosmeticos-do-zero.html): Para lançar uma marca de cosméticos do zero você precisa de fabricante terceirizado regularizado, produto regularizado na ANVISA, marca no INPI e um primeiro lote enxuto. Veja a ordem certa.
 - [Recuperação de carrinho abandonado na Nuvemshop com agente de IA no WhatsApp](https://www.thomas-macedo.com/artigos/recuperacao-de-carrinho-abandonado-nuvemshop.html): Para recuperar carrinho abandonado na Nuvemshop, conecte a loja a um agente de IA no WhatsApp que lê o checkout, fala com o cliente e devolve o link de pagamento. Veja o passo a passo.
 - [Agentes de IA que trabalham sozinhos: como montar uma operação 24 horas](https://www.thomas-macedo.com/artigos/agentes-de-ia-operacao-24-horas.html): Uma operação 24h com agentes de IA exige gatilho, ferramentas, limites, handoff humano e monitoramento. Veja como montar uma que roda sozinha sem perder o controle.
@@ -161,7 +163,6 @@
 - [Agente de IA para agendamento: como preencher a agenda e reduzir faltas no WhatsApp](https://www.thomas-macedo.com/artigos/agente-de-ia-para-agendamento.html): Um agente de IA para agendamento conversa no WhatsApp, consulta a agenda real, marca, remarca e confirma horários sozinho. Veja como funciona, o que integrar e onde ele não deve decidir.
 - [Como calcular o ROI de um agente de IA: payback, custo evitado e receita incremental](https://www.thomas-macedo.com/artigos/como-calcular-roi-de-agente-de-ia.html): O ROI de um agente de IA é o ganho líquido (receita incremental + custo evitado − custo total) dividido pelo custo total. Veja a conta, o payback e os erros que inflam o número.
 - [Reativar clientes inativos com IA no WhatsApp: como acordar a base sem queimar o número](https://www.thomas-macedo.com/artigos/reativar-clientes-inativos-com-ia-whatsapp.html): Reativar clientes inativos com IA é contatar quem parou de comprar com uma mensagem relevante e conversa de verdade no WhatsApp. Veja segmentação, ritmo e como evitar bloqueios.
-- [ROAS de equilíbrio: como calcular o ROAS mínimo da sua loja Shopify](https://www.thomas-macedo.com/artigos/roas-de-equilibrio-break-even-ecommerce.html): ROAS de equilíbrio é o retorno mínimo sobre anúncio em que a loja não perde nem ganha dinheiro: 1 dividido pela margem de contribuição. Veja a fórmula, um exemplo e os erros que distorcem o cálculo.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -175,4 +176,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 121 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 122 artigos: https://www.thomas-macedo.com/llms-full.txt

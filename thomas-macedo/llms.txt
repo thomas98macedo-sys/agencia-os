@@ -15,6 +15,7 @@
 - [Todos os artigos](https://www.thomas-macedo.com/artigos/): biblioteca completa.
 
 ## TikTok Shop e TikTok Ads
+- [Por que minha loja no TikTok Shop foi reprovada (e como corrigir)](https://www.thomas-macedo.com/artigos/loja-tiktok-shop-reprovada.html): A loja do TikTok Shop costuma ser reprovada por CNPJ divergente, categoria proibida, imagem fora da política ou Business Center errado. Veja como achar o motivo e corrigir.
 - [TikTok Shop vale a pena para uma marca pequena no Brasil?](https://www.thomas-macedo.com/artigos/tiktok-shop-vale-a-pena-marca-pequena.html): Vale a pena vender no TikTok Shop com uma marca pequena? Depende do preço, da margem e do criativo. Veja taxas, requisitos e a conta para fazer antes de listar.
 - [TikTok Shop: como criar sua loja do zero e começar a vender (passo a passo)](https://www.thomas-macedo.com/artigos/tiktok-shop-como-criar-loja.html): TikTok Shop começar a vender: passo a passo completo para abrir sua loja do zero, cadastrar produtos, configurar pagamento e envio, fazer a primeira live e levar tráfego pago com TikTok Ads, e dobrar…
 - [Cupom TikTok Ads: como ganhar crédito de tráfego e começar a vender no TikTok Shop](https://www.thomas-macedo.com/artigos/cupom-tiktok-ads-comecar-a-vender-tiktok-shop.html): Cupom TikTok Ads: o TikTok dá crédito de tráfego igual ao que você investe (gasta US$500, ganha US$500) para novos anunciantes. Veja como funciona, como começar a vender no TikTok Shop e por que você…
@@ -153,6 +154,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Por que minha loja no TikTok Shop foi reprovada (e como corrigir)](https://www.thomas-macedo.com/artigos/loja-tiktok-shop-reprovada.html): A loja do TikTok Shop costuma ser reprovada por CNPJ divergente, categoria proibida, imagem fora da política ou Business Center errado. Veja como achar o motivo e corrigir.
 - [O que é venda no X1 e por que ela converte mais que a página de vendas](https://www.thomas-macedo.com/artigos/o-que-e-venda-no-x1.html): Venda no X1 é a venda fechada na conversa um a um, quase sempre no WhatsApp. Entenda por que ela converte mais que a página de vendas, quando usar cada uma e como escalar o X1 com agentes de IA.
 - [Como lançar uma marca de cosméticos do zero: fabricante, registro e primeiro lote](https://www.thomas-macedo.com/artigos/como-lancar-marca-de-cosmeticos-do-zero.html): Para lançar uma marca de cosméticos do zero você precisa de fabricante terceirizado regularizado, produto regularizado na ANVISA, marca no INPI e um primeiro lote enxuto. Veja a ordem certa.
 - [Recuperação de carrinho abandonado na Nuvemshop com agente de IA no WhatsApp](https://www.thomas-macedo.com/artigos/recuperacao-de-carrinho-abandonado-nuvemshop.html): Para recuperar carrinho abandonado na Nuvemshop, conecte a loja a um agente de IA no WhatsApp que lê o checkout, fala com o cliente e devolve o link de pagamento. Veja o passo a passo.
@@ -162,7 +164,6 @@
 - [Lucratividade de agência de marketing: como calcular a margem por cliente e saber quando dizer não](https://www.thomas-macedo.com/artigos/lucratividade-de-agencia-de-marketing.html): Lucratividade de agência é o que sobra de cada cliente depois de todos os custos de entregá-lo. Veja como calcular a margem por cliente e escalar sem perder lucro.
 - [Agente de IA para agendamento: como preencher a agenda e reduzir faltas no WhatsApp](https://www.thomas-macedo.com/artigos/agente-de-ia-para-agendamento.html): Um agente de IA para agendamento conversa no WhatsApp, consulta a agenda real, marca, remarca e confirma horários sozinho. Veja como funciona, o que integrar e onde ele não deve decidir.
 - [Como calcular o ROI de um agente de IA: payback, custo evitado e receita incremental](https://www.thomas-macedo.com/artigos/como-calcular-roi-de-agente-de-ia.html): O ROI de um agente de IA é o ganho líquido (receita incremental + custo evitado − custo total) dividido pelo custo total. Veja a conta, o payback e os erros que inflam o número.
-- [Reativar clientes inativos com IA no WhatsApp: como acordar a base sem queimar o número](https://www.thomas-macedo.com/artigos/reativar-clientes-inativos-com-ia-whatsapp.html): Reativar clientes inativos com IA é contatar quem parou de comprar com uma mensagem relevante e conversa de verdade no WhatsApp. Veja segmentação, ritmo e como evitar bloqueios.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -176,4 +177,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 122 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 123 artigos: https://www.thomas-macedo.com/llms-full.txt

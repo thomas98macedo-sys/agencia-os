@@ -46,6 +46,7 @@
 - [Google Ads ou Meta Ads: Qual Escolher para Negócios Locais](https://www.thomas-macedo.com/artigos/google-ads-ou-meta-ads.html): Google Ads ou Meta Ads? Entenda a diferença entre intenção e descoberta, quando priorizar cada plataforma e como combiná-las para vender mais na sua região.
 
 ## Tráfego pago para marcas de produto e e-commerce
+- [Tráfego pago para loja na Nuvemshop: o que muda em relação à Shopify](https://www.thomas-macedo.com/artigos/trafego-pago-nuvemshop.html): Tráfego pago na Nuvemshop funciona com a mesma lógica da Shopify, mas muda o rastreamento, o feed de catálogo, o checkout e a leitura do ROAS. Veja o que ajustar.
 - [ROAS de equilíbrio: como calcular o ROAS mínimo da sua loja Shopify](https://www.thomas-macedo.com/artigos/roas-de-equilibrio-break-even-ecommerce.html): ROAS de equilíbrio é o retorno mínimo sobre anúncio em que a loja não perde nem ganha dinheiro: 1 dividido pela margem de contribuição. Veja a fórmula, um exemplo e os erros que distorcem o cálculo.
 - [Gestão de estoque no e-commerce: como evitar ruptura e estoque parado (giro, curva ABC e previsão de demanda)](https://www.thomas-macedo.com/artigos/gestao-de-estoque-ecommerce.html): Gestão de estoque no e-commerce é equilibrar ter o produto quando o cliente compra sem travar o caixa com estoque parado. Veja giro, curva ABC, ponto de reposição e previsão de demanda na prática.
 - [CBO ou ABO no Meta Ads para e-commerce: qual estrutura de orçamento escala melhor](https://www.thomas-macedo.com/artigos/cbo-ou-abo-meta-ads-ecommerce.html): CBO (Advantage Campaign Budget) deixa a Meta distribuir a verba entre os conjuntos; ABO trava o orçamento por conjunto. Veja quando usar cada um para escalar o e-commerce sem derrubar o ROAS.
@@ -154,6 +155,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Tráfego pago para loja na Nuvemshop: o que muda em relação à Shopify](https://www.thomas-macedo.com/artigos/trafego-pago-nuvemshop.html): Tráfego pago na Nuvemshop funciona com a mesma lógica da Shopify, mas muda o rastreamento, o feed de catálogo, o checkout e a leitura do ROAS. Veja o que ajustar.
 - [Por que minha loja no TikTok Shop foi reprovada (e como corrigir)](https://www.thomas-macedo.com/artigos/loja-tiktok-shop-reprovada.html): A loja do TikTok Shop costuma ser reprovada por CNPJ divergente, categoria proibida, imagem fora da política ou Business Center errado. Veja como achar o motivo e corrigir.
 - [O que é venda no X1 e por que ela converte mais que a página de vendas](https://www.thomas-macedo.com/artigos/o-que-e-venda-no-x1.html): Venda no X1 é a venda fechada na conversa um a um, quase sempre no WhatsApp. Entenda por que ela converte mais que a página de vendas, quando usar cada uma e como escalar o X1 com agentes de IA.
 - [Como lançar uma marca de cosméticos do zero: fabricante, registro e primeiro lote](https://www.thomas-macedo.com/artigos/como-lancar-marca-de-cosmeticos-do-zero.html): Para lançar uma marca de cosméticos do zero você precisa de fabricante terceirizado regularizado, produto regularizado na ANVISA, marca no INPI e um primeiro lote enxuto. Veja a ordem certa.
@@ -163,7 +165,6 @@
 - [Relatório de assessoria de marketing: o que deve ter e como ler os números](https://www.thomas-macedo.com/artigos/relatorio-de-assessoria-de-marketing-o-que-cobrar.html): Um bom relatório de assessoria de marketing liga o investimento à venda: faturamento, custo de aquisição, margem, criativos, funil e plano do próximo ciclo. Veja o que cobrar.
 - [Lucratividade de agência de marketing: como calcular a margem por cliente e saber quando dizer não](https://www.thomas-macedo.com/artigos/lucratividade-de-agencia-de-marketing.html): Lucratividade de agência é o que sobra de cada cliente depois de todos os custos de entregá-lo. Veja como calcular a margem por cliente e escalar sem perder lucro.
 - [Agente de IA para agendamento: como preencher a agenda e reduzir faltas no WhatsApp](https://www.thomas-macedo.com/artigos/agente-de-ia-para-agendamento.html): Um agente de IA para agendamento conversa no WhatsApp, consulta a agenda real, marca, remarca e confirma horários sozinho. Veja como funciona, o que integrar e onde ele não deve decidir.
-- [Como calcular o ROI de um agente de IA: payback, custo evitado e receita incremental](https://www.thomas-macedo.com/artigos/como-calcular-roi-de-agente-de-ia.html): O ROI de um agente de IA é o ganho líquido (receita incremental + custo evitado − custo total) dividido pelo custo total. Veja a conta, o payback e os erros que inflam o número.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -177,4 +178,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 123 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 124 artigos: https://www.thomas-macedo.com/llms-full.txt

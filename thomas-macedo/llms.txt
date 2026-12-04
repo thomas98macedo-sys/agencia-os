@@ -81,6 +81,7 @@
 - [Por que o Criativo é o que Mais Vende — Anúncios de Alta Estética](https://www.thomas-macedo.com/artigos/criativos-de-alta-estetica.html): Criativos de alta estética vendem mais: veja como roteiro, gravação e edição transformam anúncios em resultado. Por Thomas Macedo, especialista em tráfego.
 
 ## Agentes de IA e automação
+- [Como documentar um processo para ele virar um agente de IA (do POP ao prompt)](https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html): Para um processo virar agente de IA, documente gatilho, resultado, decisões em formato se/então, conhecimento, ações e limites. Veja o passo a passo do POP ao prompt.
 - [Agentes de IA que trabalham sozinhos: como montar uma operação 24 horas](https://www.thomas-macedo.com/artigos/agentes-de-ia-operacao-24-horas.html): Uma operação 24h com agentes de IA exige gatilho, ferramentas, limites, handoff humano e monitoramento. Veja como montar uma que roda sozinha sem perder o controle.
 - [Como calcular o ROI de um agente de IA: payback, custo evitado e receita incremental](https://www.thomas-macedo.com/artigos/como-calcular-roi-de-agente-de-ia.html): O ROI de um agente de IA é o ganho líquido (receita incremental + custo evitado − custo total) dividido pelo custo total. Veja a conta, o payback e os erros que inflam o número.
 - [Ferramentas para criar agentes de IA: no-code, low-code ou código (e qual escolher)](https://www.thomas-macedo.com/artigos/ferramentas-para-criar-agente-de-ia.html): n8n, Make, Dify, plataforma pronta ou código próprio? Veja as ferramentas para criar um agente de IA, as vantagens e limites de cada uma e como escolher sem travar na hora de escalar.
@@ -155,6 +156,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Como documentar um processo para ele virar um agente de IA (do POP ao prompt)](https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html): Para um processo virar agente de IA, documente gatilho, resultado, decisões em formato se/então, conhecimento, ações e limites. Veja o passo a passo do POP ao prompt.
 - [Tráfego pago para loja na Nuvemshop: o que muda em relação à Shopify](https://www.thomas-macedo.com/artigos/trafego-pago-nuvemshop.html): Tráfego pago na Nuvemshop funciona com a mesma lógica da Shopify, mas muda o rastreamento, o feed de catálogo, o checkout e a leitura do ROAS. Veja o que ajustar.
 - [Por que minha loja no TikTok Shop foi reprovada (e como corrigir)](https://www.thomas-macedo.com/artigos/loja-tiktok-shop-reprovada.html): A loja do TikTok Shop costuma ser reprovada por CNPJ divergente, categoria proibida, imagem fora da política ou Business Center errado. Veja como achar o motivo e corrigir.
 - [O que é venda no X1 e por que ela converte mais que a página de vendas](https://www.thomas-macedo.com/artigos/o-que-e-venda-no-x1.html): Venda no X1 é a venda fechada na conversa um a um, quase sempre no WhatsApp. Entenda por que ela converte mais que a página de vendas, quando usar cada uma e como escalar o X1 com agentes de IA.
@@ -164,7 +166,6 @@
 - [TikTok Shop vale a pena para uma marca pequena no Brasil?](https://www.thomas-macedo.com/artigos/tiktok-shop-vale-a-pena-marca-pequena.html): Vale a pena vender no TikTok Shop com uma marca pequena? Depende do preço, da margem e do criativo. Veja taxas, requisitos e a conta para fazer antes de listar.
 - [Relatório de assessoria de marketing: o que deve ter e como ler os números](https://www.thomas-macedo.com/artigos/relatorio-de-assessoria-de-marketing-o-que-cobrar.html): Um bom relatório de assessoria de marketing liga o investimento à venda: faturamento, custo de aquisição, margem, criativos, funil e plano do próximo ciclo. Veja o que cobrar.
 - [Lucratividade de agência de marketing: como calcular a margem por cliente e saber quando dizer não](https://www.thomas-macedo.com/artigos/lucratividade-de-agencia-de-marketing.html): Lucratividade de agência é o que sobra de cada cliente depois de todos os custos de entregá-lo. Veja como calcular a margem por cliente e escalar sem perder lucro.
-- [Agente de IA para agendamento: como preencher a agenda e reduzir faltas no WhatsApp](https://www.thomas-macedo.com/artigos/agente-de-ia-para-agendamento.html): Um agente de IA para agendamento conversa no WhatsApp, consulta a agenda real, marca, remarca e confirma horários sozinho. Veja como funciona, o que integrar e onde ele não deve decidir.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -178,4 +179,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 124 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 125 artigos: https://www.thomas-macedo.com/llms-full.txt

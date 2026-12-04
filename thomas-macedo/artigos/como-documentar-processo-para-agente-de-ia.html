@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TXSF2K6K');</script>
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8" />
+  <script>try{var q=new URLSearchParams(location.search).get("paleta");if(q)localStorage.setItem("paleta",q);if((q||localStorage.getItem("paleta"))==="classica")document.documentElement.classList.add("pal-classica");if(localStorage.getItem("tema")==="escuro")document.documentElement.setAttribute("data-theme","dark");var fq=new URLSearchParams(location.search).get("fonte");if(fq)localStorage.setItem("fonte",fq);var ff=fq||localStorage.getItem("fonte");var FF={tiktok:"Hanken+Grotesk:wght@800",jakarta:"Plus+Jakarta+Sans:wght@800",inter:"Inter+Tight:wght@800"};if(FF[ff]){document.documentElement.setAttribute("data-fonte",ff);var l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family="+FF[ff]+"&display=swap";document.head.appendChild(l)}}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Como documentar um processo para ele virar um agente de IA (do POP ao prompt) | Thomas Macedo</title>
+  <meta name="description" content="Para um processo virar agente de IA, documente gatilho, resultado, decisões em formato se/então, conhecimento, ações e limites. Veja o passo a passo do POP ao prompt." />
+  <meta name="keywords" content="documentar processo para agente de IA, POP para IA, do POP ao prompt, mapear processo para automação, como criar agente de IA, procedimento operacional padrão IA, Thomas Macedo" />
+  <meta name="author" content="Thomas Macedo" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html" />
+  <meta name="theme-color" content="#FAF8F3" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Thomas Macedo" />
+  <meta property="og:title" content="Do POP ao prompt: como documentar um processo para virar agente de IA" />
+  <meta property="og:description" content="O POP escrito para gente não serve direto para IA. Veja como transformar o processo em gatilho, decisões, conhecimento, ações e limites." />
+  <meta property="og:url" content="https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html" />
+  <meta property="og:image" content="https://www.thomas-macedo.com/img/thomas-macedo-conteudo-escala.jpeg" />
+  <meta property="article:author" content="Thomas Macedo" />
+  <meta property="article:published_time" content="2026-12-04" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Do POP ao prompt: como documentar um processo para virar agente de IA" />
+  <meta name="twitter:description" content="O POP escrito para gente não serve direto para IA. Veja como transformar o processo em gatilho, decisões, conhecimento, ações e limites." />
+  <meta name="twitter:image" content="https://www.thomas-macedo.com/img/thomas-macedo-conteudo-escala.jpeg" />
+
+  <link rel="icon" type="image/png" sizes="48x48" href="../favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <noscript><style>.reveal{opacity:1;transform:none}.img-reveal::after{display:none}.img-reveal img{transform:none}.img-reveal .chip{opacity:1;transform:none}[data-split] .wi{transform:none}.wa-float{opacity:1;transform:none;pointer-events:auto;visibility:visible}.k-line .fill{clip-path:none}</style></noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"BlogPosting",
+    "mainEntityOfPage":{"@type":"WebPage","@id":"https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html"},
+    "headline":"Como documentar um processo para ele virar um agente de IA (do POP ao prompt)",
+    "description":"Para um processo virar agente de IA, documente gatilho, resultado, decisões em formato se/então, conhecimento, ações e limites. Veja o passo a passo do POP ao prompt.",
+    "image":"https://www.thomas-macedo.com/img/thomas-macedo-conteudo-escala.jpeg",
+    "datePublished":"2026-12-04","dateModified":"2026-12-04",
+    "inLanguage":"pt-BR",
+    "author":{"@type":"Person","@id":"https://www.thomas-macedo.com/#thomas-macedo","name":"Thomas Macedo","url":"https://www.thomas-macedo.com/","jobTitle":"Especialista em IA, Criação de Marcas e Tráfego Pago","worksFor":{"@type":"Organization","name":"Gene Company"},"sameAs":["https://www.instagram.com/thomasmacedoo","https://www.linkedin.com/in/thomas-macedo-23896216a/"]},
+    "publisher":{"@id":"https://www.thomas-macedo.com/#thomas-macedo"},
+    "keywords":"documentar processo para agente de IA, POP para IA, do POP ao prompt, mapear processo para automação, como criar agente de IA, procedimento operacional padrão IA, Thomas Macedo"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"BreadcrumbList",
+    "itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Início","item":"https://www.thomas-macedo.com/"},
+      {"@type":"ListItem","position":2,"name":"Artigos","item":"https://www.thomas-macedo.com/artigos/"},
+      {"@type":"ListItem","position":3,"name":"Como documentar um processo para virar agente de IA","item":"https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"FAQPage",
+    "mainEntity":[{"@type":"Question","name":"Posso usar o POP que já tenho para criar um agente de IA?","acceptedAnswer":{"@type":"Answer","text":"Pode usar como ponto de partida, mas raramente dá para colar direto. O POP comum é escrito para uma pessoa que já conhece a empresa e preenche lacunas com bom senso. Para o agente, é preciso explicitar o gatilho, o resultado esperado, cada decisão em formato se/então, o conhecimento que ele consulta, as ações que pode executar e os limites de quando chamar um humano."}},{"@type":"Question","name":"Qual a diferença entre um POP e um prompt de agente de IA?","acceptedAnswer":{"@type":"Answer","text":"O POP descreve como uma pessoa executa uma tarefa. O prompt é a instrução que define papel, objetivo, regras de decisão, tom e limites do agente. Do POP saem três coisas diferentes: as regras vão para o prompt, as informações (preços, políticas, catálogo) vão para a base de conhecimento e as ações (agendar, consultar, registrar) viram ferramentas integradas."}},{"@type":"Question","name":"Quanto tempo leva para documentar um processo para IA?","acceptedAnswer":{"@type":"Answer","text":"Depende do tamanho do processo. Um processo único e bem delimitado, como qualificar um lead no WhatsApp, costuma caber em poucas sessões de levantamento com quem executa a tarefa, mais a análise de conversas reais. O que mais atrasa não é escrever, e sim descobrir as exceções que ninguém tinha colocado no papel."}},{"@type":"Question","name":"Quem deve documentar o processo: o dono ou quem executa?","acceptedAnswer":{"@type":"Answer","text":"Os dois. Quem executa sabe como o processo acontece de verdade, com as exceções e atalhos. O dono define o objetivo, o que é inegociável e onde o agente não pode decidir sozinho. Documentar só com o dono gera um processo idealizado que quebra na primeira conversa real."}},{"@type":"Question","name":"Todo processo pode virar um agente de IA?","acceptedAnswer":{"@type":"Answer","text":"Não. Os melhores candidatos são processos repetitivos, com volume, regras claras e resultado mensurável, como atendimento, qualificação, agendamento e follow-up. Processos que dependem de julgamento sensível, negociação complexa ou responsabilidade técnica e legal devem ficar com pessoas ou ter o agente apenas como apoio."}}]
+  }
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DLLXR3FH2R"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DLLXR3FH2R');
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TXSF2K6K"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+  <header>
+    <div class="wrap">
+      <nav>
+        <a href="../index.html" class="wordmark">Thomas <span>Macedo</span></a>
+        <div class="nav-links">
+          <a href="../index.html" class="hide-mob">TikTok &amp; Performance</a>
+          <a href="../marcas.html" class="hide-mob">Marcas &amp; E-commerce</a>
+          <a href="../artigos/" class="active hide-mob">Artigos</a>
+          <a href="https://wa.me/5513991501840?text=Ol%C3%A1%20Thomas%2C%20vim%20pelo%20seu%20site" class="nav-cta" target="_blank" rel="noopener">Falar comigo</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap"><nav class="crumb"><a href="../index.html">Início</a><span>/</span><a href="../artigos/">Artigos</a><span>/</span>Como documentar um processo para virar agente de IA</nav></div>
+
+  <article>
+    <header class="article-head">
+      <span class="eyebrow">Inteligência Artificial</span>
+      <h1>Como documentar um processo para ele virar um agente de IA (do POP ao prompt)</h1>
+      <p class="dek">O agente de IA só é tão bom quanto o processo que você entrega para ele. Aqui está o método para pegar o POP que mora na cabeça do seu time e transformar em algo que uma IA consegue executar sem inventar.</p>
+      <div class="article-meta">
+        <span>Por Thomas Macedo</span><span class="dot"></span><span>9 min de leitura</span><span class="dot"></span><span>Atualizado em 2026</span>
+      </div>
+    </header>
+
+    <div class="article-cover">
+      <img src="../img/thomas-macedo-conteudo-escala.jpeg" alt="Thomas Macedo documentando processos de empresa para transformar em agentes de IA" width="1000" height="500" style="object-position:center 40%" />
+    </div>
+
+    <div class="prose">
+      <p><strong>Para um processo virar agente de IA, você precisa documentar seis coisas: o gatilho que inicia a tarefa, o resultado esperado, as decisões no formato “se… então…”, o conhecimento que o agente consulta, as ações que ele pode executar e os limites de quando passar para um humano.</strong> O POP tradicional, escrito para uma pessoa, não basta: ele pressupõe bom senso e contexto que a IA não tem. O trabalho é separar o POP em três camadas — regras viram prompt, informações viram base de conhecimento e ações viram ferramentas integradas.</p>
+
+      <p>Eu digo isso por experiência: criei mais de 50 agentes de IA autônomos que rodam nas operações das minhas empresas (<a href="../agentes-de-ia.html">veja como funcionam</a>). Em quase todos, o gargalo não foi a tecnologia. Foi o processo, que existia só na cabeça de alguém.</p>
+
+      <div class="callout">
+        <span class="k">Resumo rápido</span>
+        <ul>
+          <li>Documente o processo <strong>como ele acontece</strong>, não como deveria acontecer.</li>
+          <li>Separe em <strong>regras</strong> (prompt), <strong>informações</strong> (base de conhecimento) e <strong>ações</strong> (ferramentas).</li>
+          <li>Toda decisão vira <strong>“se… então…”</strong>, com as exceções escritas.</li>
+          <li>Defina por escrito <strong>o que o agente nunca faz</strong> e quando chama uma pessoa.</li>
+          <li>Valide com <strong>conversas reais</strong> antes de colocar em produção.</li>
+        </ul>
+      </div>
+
+      <h2>Por que o POP comum não serve direto para um agente de IA?</h2>
+      <p>O POP (procedimento operacional padrão) foi pensado para gente. Ele diz “atenda o cliente com cordialidade e entenda a necessidade dele”. Uma pessoa treinada entende o que isso significa na prática. Um agente de IA não: ele vai preencher a lacuna com o que parece plausível — e é exatamente aí que nasce a <a href="./alucinacao-e-guardrails-de-agentes-de-ia.html">alucinação</a>.</p>
+      <p>Três problemas aparecem em quase todo POP que chega para mim:</p>
+      <ul>
+        <li><strong>Lacunas de julgamento:</strong> “use o bom senso”, “avalie o caso” — o agente precisa de critério, não de bom senso.</li>
+        <li><strong>Exceções invisíveis:</strong> o atendente sabe que cliente antigo tem condição diferente, mas isso nunca foi escrito.</li>
+        <li><strong>Mistura de camadas:</strong> regra, preço, política e passo a passo de sistema ficam todos no mesmo parágrafo.</li>
+      </ul>
+
+      <h2>O que um processo precisa ter para virar agente de IA?</h2>
+      <p>Use esta tabela como checklist. Se uma linha está vazia, o agente vai improvisar justamente nela.</p>
+      <table>
+        <thead><tr><th>Elemento do processo</th><th>Pergunta que responde</th><th>Vira o quê no agente</th></tr></thead>
+        <tbody>
+          <tr><td>Gatilho</td><td>O que inicia a tarefa?</td><td>Evento de entrada (mensagem no WhatsApp, formulário, pedido)</td></tr>
+          <tr><td>Resultado</td><td>Quando a tarefa está concluída?</td><td>Objetivo do prompt e métrica de sucesso</td></tr>
+          <tr><td>Decisões</td><td>O que fazer em cada situação?</td><td>Regras “se… então…” no prompt</td></tr>
+          <tr><td>Conhecimento</td><td>O que é preciso saber para responder?</td><td>Base de conhecimento (preços, políticas, FAQ)</td></tr>
+          <tr><td>Ações</td><td>O que precisa ser feito em sistemas?</td><td>Ferramentas (agenda, CRM, ERP, plataforma da loja)</td></tr>
+          <tr><td>Limites</td><td>O que nunca pode ser feito ou prometido?</td><td>Guardrails e regras de handoff humano</td></tr>
+          <tr><td>Tom</td><td>Como a empresa fala?</td><td>Seção de estilo e exemplos no prompt</td></tr>
+        </tbody>
+      </table>
+      <p>Se quiser entender cada uma dessas camadas por dentro, leia a <a href="./anatomia-de-um-agente-de-ia.html">anatomia de um agente de IA que funciona</a>.</p>
+
+      <h2>Passo a passo: do POP ao prompt</h2>
+
+      <h3>1. Escolha um processo só e delimite começo e fim</h3>
+      <p>Não documente “o atendimento”. Documente “qualificar o lead que chega pelo anúncio no WhatsApp e agendar a reunião”. Processo bom para agente é repetitivo, tem volume e tem um resultado que dá para medir. Escreva em uma frase: <em>começa quando… termina quando…</em>. Se não cabe em uma frase, o processo ainda está grande demais. O guia de <a href="./automacao-de-processos-com-ia.html">automação de processos com IA</a> ajuda a escolher por onde começar.</p>
+
+      <h3>2. Documente o processo real, não o ideal</h3>
+      <p>O maior erro é sentar com o dono e escrever como ele <em>acha</em> que o processo funciona. Vá para a fonte:</p>
+      <ul>
+        <li>Leia conversas reais de WhatsApp e e-mail (as boas e as que deram errado).</li>
+        <li>Sente com quem executa a tarefa e peça para ela narrar os últimos casos difíceis.</li>
+        <li>Liste as perguntas que os clientes mais fazem — com as palavras deles.</li>
+        <li>Anote os atalhos e exceções: “quando é cliente antigo, eu faço diferente”.</li>
+      </ul>
+      <p>O dono entra no fim, para definir o que é inegociável e onde o agente não pode decidir sozinho.</p>
+
+      <h3>3. Separe regra, conhecimento e ação</h3>
+      <p>Pegue o material levantado e classifique cada frase em uma de três caixas:</p>
+      <ul>
+        <li><strong>Regra</strong> (como decidir e se comportar) → vai para o <a href="./como-escrever-o-prompt-de-um-agente-de-ia.html">prompt do agente</a>.</li>
+        <li><strong>Conhecimento</strong> (preço, prazo, política de troca, horários, catálogo) → vai para a <a href="./base-de-conhecimento-rag-para-agente-de-ia.html">base de conhecimento</a>, porque muda com frequência e não deve ficar “chumbado” no prompt.</li>
+        <li><strong>Ação</strong> (consultar agenda, criar lead no CRM, gerar link de pagamento, ver status de pedido na Shopify, Nuvemshop, Yampi ou Tray) → vira ferramenta integrada.</li>
+      </ul>
+      <p>Essa separação é o coração do método. Quando o preço muda, você atualiza um documento — não reescreve o agente.</p>
+
+      <h3>4. Escreva toda decisão como “se… então…”</h3>
+      <p>Transforme cada “avalie o caso” em critério objetivo. Exemplo:</p>
+      <ul>
+        <li><em>POP:</em> “Verifique se o cliente tem perfil.”</li>
+        <li><em>Para o agente:</em> “Se o cliente informar faturamento mensal abaixo do mínimo, explique com educação que o serviço não se encaixa e ofereça o conteúdo gratuito. Se estiver acima, siga para o agendamento. Se não quiser informar, faça a pergunta de outra forma uma vez; se recusar de novo, siga para o agendamento e marque o lead como ‘sem informação’.”</li>
+      </ul>
+      <p>Repare que a regra cobre o caminho feliz <strong>e</strong> as exceções. É a parte que dá mais trabalho e a que mais evita erro.</p>
+
+      <h3>5. Defina limites e o momento do handoff</h3>
+      <p>Escreva uma lista curta e explícita do que o agente <strong>nunca</strong> faz: dar desconto fora da tabela, prometer prazo que não está no sistema, opinar sobre tema jurídico ou de saúde, discutir com cliente irritado. Para cada limite, diga o que ele faz no lugar — normalmente, <a href="./handoff-humano-em-agentes-de-ia.html">passar para uma pessoa</a> com o resumo da conversa.</p>
+      <p>Se o processo envolve dados pessoais, documente também o que pode ser coletado, onde fica guardado e por quanto tempo — o princípio da LGPD é coletar só o necessário para a finalidade. Detalhes no artigo sobre <a href="./lgpd-e-seguranca-de-dados-em-agentes-de-ia.html">LGPD em agentes de IA</a>.</p>
+
+      <h3>6. Junte exemplos bons e ruins</h3>
+      <p>Separe de três a cinco conversas reais que representam o atendimento ideal e algumas que deram errado, explicando o porquê. A própria <a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener nofollow">documentação de engenharia de prompt da Anthropic</a> recomenda instruções claras e diretas e o uso de exemplos para guiar o comportamento do modelo. Exemplo ensina tom e critério melhor do que qualquer adjetivo.</p>
+
+      <h3>7. Monte o prompt e teste com casos reais</h3>
+      <p>Só agora o POP vira prompt. Uma estrutura que funciona:</p>
+      <ol>
+        <li><strong>Papel e objetivo:</strong> quem é o agente e qual resultado ele persegue.</li>
+        <li><strong>Contexto da empresa:</strong> o essencial em poucas linhas.</li>
+        <li><strong>Fluxo:</strong> as etapas do processo, em ordem.</li>
+        <li><strong>Regras de decisão:</strong> os “se… então…” do passo 4.</li>
+        <li><strong>Ferramentas:</strong> quando usar cada uma.</li>
+        <li><strong>Limites e handoff:</strong> o que nunca fazer e quando chamar alguém.</li>
+        <li><strong>Tom e exemplos:</strong> como falar, com as conversas do passo 6.</li>
+      </ol>
+      <p>Depois, rode o agente contra as conversas reais que você levantou no passo 2 e veja onde ele erra. Cada erro aponta para uma lacuna na documentação, não “na IA”. O método completo de validação está em <a href="./como-testar-agente-de-ia-antes-de-producao.html">como testar um agente de IA antes de produção</a>.</p>
+
+      <blockquote><p>Se o seu melhor funcionário não consegue explicar o processo por escrito, o agente não vai conseguir executar. Documentar é o trabalho; o prompt é só o resultado.</p></blockquote>
+
+      <h2>Exemplo prático: o POP de qualificação que virou a Friday</h2>
+      <p>A Friday é o agente que eu criei para atender empresários no WhatsApp. O processo humano era simples de falar e difícil de escrever: “conversa com quem chegou, entende se faz sentido e marca a consultoria”. Destrinchado, ele virou:</p>
+      <div class="callout">
+        <span class="k">Do POP ao agente</span>
+        <ul>
+          <li><strong>Gatilho:</strong> mensagem nova no WhatsApp.</li>
+          <li><strong>Resultado:</strong> consultoria agendada com o lead qualificado — ou lead encerrado com educação.</li>
+          <li><strong>Decisões:</strong> perguntas de qualificação em ordem, com o que fazer para cada resposta.</li>
+          <li><strong>Conhecimento:</strong> o que é cada serviço, para quem serve e para quem não serve.</li>
+          <li><strong>Ações:</strong> consultar horários livres e registrar o agendamento.</li>
+          <li><strong>Limites:</strong> não fechar preço sem diagnóstico; passar para humano quando o caso foge do escopo.</li>
+        </ul>
+      </div>
+      <p>Com o processo documentado assim, a Friday atendeu 341 empresários no WhatsApp, agendou 41 consultorias sem nenhum humano e gerou 19 contratos (<a href="../agentes-de-ia.html">detalhes do caso</a>). E a mesma documentação ainda virou fonte de dados: no <a href="./o-que-88-empresarios-disseram-a-friday.html">estudo com 88 empresários que conversaram com a Friday depois de uma palestra</a>, 49% disseram que o maior gargalo é gerar clientes.</p>
+
+      <h2>Erros mais comuns ao documentar um processo para IA</h2>
+      <ul>
+        <li><strong>Documentar tudo de uma vez:</strong> comece por um processo; o resto vem depois.</li>
+        <li><strong>Colocar preço e política dentro do prompt:</strong> desatualiza rápido e o agente passa informação errada.</li>
+        <li><strong>Não escrever o “não”:</strong> sem limites explícitos, o agente tenta ajudar demais e promete o que não pode.</li>
+        <li><strong>Pular as exceções:</strong> o caminho feliz é 70% do trabalho do humano, mas é na exceção que o agente quebra.</li>
+        <li><strong>Tratar a documentação como pronta:</strong> todo log de conversa errada é uma linha nova no processo. A documentação vive junto com o agente.</li>
+      </ul>
+      <p>Esse é um dos temas centrais do meu livro <a href="./livro-a-empresa-que-trabalha-sozinha.html">“A Empresa que Trabalha Sozinha”</a>: a empresa só consegue ser operada por agentes quando os processos saem da cabeça das pessoas e vão para o papel. Se a sua operação é uma agência, vale ler também sobre <a href="./processos-e-pops-de-agencia-de-marketing.html">processos e POPs de agência</a>.</p>
+
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <details open><summary>Posso usar o POP que já tenho para criar um agente de IA?</summary><p>Pode usar como ponto de partida, mas raramente dá para colar direto. O POP comum é escrito para uma pessoa que já conhece a empresa e preenche lacunas com bom senso. Para o agente, é preciso explicitar o gatilho, o resultado esperado, cada decisão em formato se/então, o conhecimento que ele consulta, as ações que pode executar e os limites de quando chamar um humano.</p></details>
+        <details><summary>Qual a diferença entre um POP e um prompt de agente de IA?</summary><p>O POP descreve como uma pessoa executa uma tarefa. O prompt é a instrução que define papel, objetivo, regras de decisão, tom e limites do agente. Do POP saem três coisas diferentes: as regras vão para o prompt, as informações (preços, políticas, catálogo) vão para a base de conhecimento e as ações (agendar, consultar, registrar) viram ferramentas integradas.</p></details>
+        <details><summary>Quanto tempo leva para documentar um processo para IA?</summary><p>Depende do tamanho do processo. Um processo único e bem delimitado, como qualificar um lead no WhatsApp, costuma caber em poucas sessões de levantamento com quem executa a tarefa, mais a análise de conversas reais. O que mais atrasa não é escrever, e sim descobrir as exceções que ninguém tinha colocado no papel.</p></details>
+        <details><summary>Quem deve documentar o processo: o dono ou quem executa?</summary><p>Os dois. Quem executa sabe como o processo acontece de verdade, com as exceções e atalhos. O dono define o objetivo, o que é inegociável e onde o agente não pode decidir sozinho. Documentar só com o dono gera um processo idealizado que quebra na primeira conversa real.</p></details>
+        <details><summary>Todo processo pode virar um agente de IA?</summary><p>Não. Os melhores candidatos são processos repetitivos, com volume, regras claras e resultado mensurável, como atendimento, qualificação, agendamento e follow-up. Processos que dependem de julgamento sensível, negociação complexa ou responsabilidade técnica e legal devem ficar com pessoas ou ter o agente apenas como apoio.</p></details>
+      </div>
+    </div>
+
+    <aside class="svc-hub">
+      <span class="svc-k">Serviço</span>
+      <b>Agentes de IA para empresas</b>
+      <p>Agentes que atendem, qualificam e agendam no WhatsApp 24h. A Friday agendou 41 consultorias sozinha.</p>
+      <a href="../agentes-de-ia.html">Ver como funciona <span class="arrow">→</span></a>
+    </aside>
+
+    <div class="author-box">
+      <img src="../img/thomas-macedo-palestra.jpeg" alt="Thomas Macedo" />
+      <div>
+        <div class="a-name"><a href="../sobre.html" style="color:inherit;border-bottom:1px solid var(--line-strong)">Thomas Macedo</a></div>
+        <p class="a-bio">Fundador da Gene Company e diretor da LINCE Performance, parceiro do TikTok for Business. Lança marcas, monta lojas no TikTok Shop, faz tráfego pago para marcas, negócios locais e clínicas e cria agentes de IA de atendimento e recuperação de vendas. Santos/SP, atende todo o Brasil. <a href="https://wa.me/5513991501840?text=Ol%C3%A1%20Thomas%2C%20vim%20pelo%20artigo" target="_blank" rel="noopener">Fale comigo no WhatsApp →</a></p>
+      </div>
+    </div>
+  </article>
+
+  <section class="related">
+    <div class="wrap-narrow" style="padding:0">
+      <p class="eyebrow eyebrow-ink" style="display:block;margin-bottom:8px">Continue lendo</p>
+      <div class="related-grid">
+        <a href="../artigos/como-escrever-o-prompt-de-um-agente-de-ia.html"><span class="r-cat">Inteligência Artificial</span><h3>Prompt de agente de IA: como escrever a instrução que define o comportamento</h3></a>
+        <a href="../artigos/base-de-conhecimento-rag-para-agente-de-ia.html"><span class="r-cat">Inteligência Artificial</span><h3>Base de conhecimento e RAG: como dar à IA o conhecimento da sua empresa</h3></a>
+        <a href="../artigos/como-criar-agentes-de-ia.html"><span class="r-cat">Inteligência Artificial</span><h3>Como criar agentes de IA para empresas: o passo a passo</h3></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <span class="eyebrow">Vamos conversar</span>
+      <h2 class="display mt-m" style="font-size:clamp(2.2rem,5vw,4rem)">Quero IA<br>na minha empresa.</h2>
+      <p class="lead mt-m" style="color:rgba(244,241,234,.8);max-width:48ch">Conte sobre o seu negócio e receba um diagnóstico do seu tráfego, criativos, marca e atendimento com IA.</p>
+      <div class="contact-row">
+        <a href="https://wa.me/5513991501840?text=Ol%C3%A1%20Thomas%2C%20vim%20pelo%20artigo" class="btn" target="_blank" rel="noopener">WhatsApp (13) 99150-1840 <span class="arrow">→</span></a>
+        <a href="https://www.instagram.com/thomasmacedoo" class="link-underline" target="_blank" rel="noopener" style="color:var(--paper)">Instagram @thomasmacedoo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <span>© 2026 Thomas Macedo — IA, criação de marcas e tráfego pago. Santos, Baixada Santista, Brasil &amp; exterior.</span>
+        <div class="foot-links">
+          <a href="../index.html">TikTok &amp; Performance</a>
+          <a href="../marcas.html">Marcas &amp; E-commerce</a>
+          <a href="../artigos/">Artigos</a>
+          <a href="../tiktok-shop.html">TikTok Shop</a>
+          <a href="../trafego-pago.html">Tráfego pago</a>
+          <a href="../agentes-de-ia.html">Agentes de IA</a>
+          <a href="../sobre.html">Sobre</a>
+          <a href="https://www.instagram.com/thomasmacedoo" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/in/thomas-macedo-23896216a/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.linkedin.com/company/102946615/" target="_blank" rel="noopener">LINCE Performance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5513991501840?text=Ol%C3%A1%20Thomas%2C%20vim%20pelo%20seu%20site" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.477-.911zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="../site.js" defer></script>
+  <!-- Conversões (Thomas Macedo) -->
+  <script>
+  (function(){
+    function ev(name, params){ if(typeof gtag==='function'){ gtag('event', name, params||{}); } }
+    document.addEventListener('click', function(e){
+      var a = e.target.closest && e.target.closest('a');
+      if(!a) return;
+      var href = (a.getAttribute('href')||'').toLowerCase();
+      if(href.indexOf('wa.me')>-1 || href.indexOf('whatsapp')>-1){
+        ev('whatsapp_click', {link_url:href, location:location.pathname});
+      } else if(href.indexOf('instagram.com')>-1){
+        ev('social_click', {network:'instagram', location:location.pathname});
+      } else if(href.indexOf('linkedin.com')>-1){
+        ev('social_click', {network:'linkedin', location:location.pathname});
+      } else if(a.classList.contains('btn') || a.classList.contains('nav-cta')){
+        ev('cta_click', {label:(a.textContent||'').trim().slice(0,80), location:location.pathname});
+      }
+    }, true);
+    // Profundidade de rolagem
+    var hit={25:false,50:false,75:false,90:false};
+    function onScroll(){
+      var h=document.documentElement, b=document.body;
+      var st=(h.scrollTop||b.scrollTop), sh=(h.scrollHeight||b.scrollHeight)-h.clientHeight;
+      if(sh<=0) return;
+      var p=Math.round(st/sh*100);
+      [25,50,75,90].forEach(function(m){ if(p>=m && !hit[m]){ hit[m]=true; ev('scroll_depth', {percent:m, location:location.pathname}); } });
+    }
+    window.addEventListener('scroll', onScroll, {passive:true});
+  })();
+  </script>
+</body>
+</html>

@@ -132,6 +132,7 @@
 - [Agentes de IA para e-commerce: como recuperar vendas perdidas](https://www.thomas-macedo.com/artigos/agentes-de-ia-para-ecommerce-recuperar-vendas.html): Como agentes de IA recuperam carrinho abandonado, reengajam clientes e aumentam a recompra no e-commerce. Guia prático por Thomas Macedo.
 
 ## Atendimento X1 e vendas no WhatsApp com IA
+- [Agente de IA para vender no X1 do WhatsApp: como funciona na prática](https://www.thomas-macedo.com/artigos/agente-de-ia-para-vender-no-x1.html): Um agente de IA para vender no X1 responde o cliente na hora, qualifica, conduz a conversa até o pagamento e chama o vendedor humano quando precisa. Veja como funciona.
 - [O que é venda no X1 e por que ela converte mais que a página de vendas](https://www.thomas-macedo.com/artigos/o-que-e-venda-no-x1.html): Venda no X1 é a venda fechada na conversa um a um, quase sempre no WhatsApp. Entenda por que ela converte mais que a página de vendas, quando usar cada uma e como escalar o X1 com agentes de IA.
 - [Agente de IA para agendamento: como preencher a agenda e reduzir faltas no WhatsApp](https://www.thomas-macedo.com/artigos/agente-de-ia-para-agendamento.html): Um agente de IA para agendamento conversa no WhatsApp, consulta a agenda real, marca, remarca e confirma horários sozinho. Veja como funciona, o que integrar e onde ele não deve decidir.
 - [Agente de voz com IA: como funciona o atendimento por telefone feito por inteligência artificial](https://www.thomas-macedo.com/artigos/agente-de-voz-com-ia.html): Um agente de voz com IA é um sistema que atende e faz ligações telefônicas falando como uma pessoa, entende o cliente e age nos sistemas da empresa. Veja como funciona, onde vale e quando ainda não…
@@ -157,6 +158,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Agente de IA para vender no X1 do WhatsApp: como funciona na prática](https://www.thomas-macedo.com/artigos/agente-de-ia-para-vender-no-x1.html): Um agente de IA para vender no X1 responde o cliente na hora, qualifica, conduz a conversa até o pagamento e chama o vendedor humano quando precisa. Veja como funciona.
 - [Cartão recusado: como recuperar a venda que falhou no pagamento](https://www.thomas-macedo.com/artigos/cartao-recusado-recuperar-venda.html): Cartão recusado não é cliente perdido. Veja os motivos da recusa, como um agente de IA aborda o cliente no WhatsApp e como fechar a venda por Pix ou novo cartão.
 - [Como documentar um processo para ele virar um agente de IA (do POP ao prompt)](https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html): Para um processo virar agente de IA, documente gatilho, resultado, decisões em formato se/então, conhecimento, ações e limites. Veja o passo a passo do POP ao prompt.
 - [Tráfego pago para loja na Nuvemshop: o que muda em relação à Shopify](https://www.thomas-macedo.com/artigos/trafego-pago-nuvemshop.html): Tráfego pago na Nuvemshop funciona com a mesma lógica da Shopify, mas muda o rastreamento, o feed de catálogo, o checkout e a leitura do ROAS. Veja o que ajustar.
@@ -166,7 +168,6 @@
 - [Recuperação de carrinho abandonado na Nuvemshop com agente de IA no WhatsApp](https://www.thomas-macedo.com/artigos/recuperacao-de-carrinho-abandonado-nuvemshop.html): Para recuperar carrinho abandonado na Nuvemshop, conecte a loja a um agente de IA no WhatsApp que lê o checkout, fala com o cliente e devolve o link de pagamento. Veja o passo a passo.
 - [Agentes de IA que trabalham sozinhos: como montar uma operação 24 horas](https://www.thomas-macedo.com/artigos/agentes-de-ia-operacao-24-horas.html): Uma operação 24h com agentes de IA exige gatilho, ferramentas, limites, handoff humano e monitoramento. Veja como montar uma que roda sozinha sem perder o controle.
 - [TikTok Shop vale a pena para uma marca pequena no Brasil?](https://www.thomas-macedo.com/artigos/tiktok-shop-vale-a-pena-marca-pequena.html): Vale a pena vender no TikTok Shop com uma marca pequena? Depende do preço, da margem e do criativo. Veja taxas, requisitos e a conta para fazer antes de listar.
-- [Relatório de assessoria de marketing: o que deve ter e como ler os números](https://www.thomas-macedo.com/artigos/relatorio-de-assessoria-de-marketing-o-que-cobrar.html): Um bom relatório de assessoria de marketing liga o investimento à venda: faturamento, custo de aquisição, margem, criativos, funil e plano do próximo ciclo. Veja o que cobrar.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -180,4 +181,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 126 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 127 artigos: https://www.thomas-macedo.com/llms-full.txt

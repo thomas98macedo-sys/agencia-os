@@ -15,6 +15,7 @@
 - [Todos os artigos](https://www.thomas-macedo.com/artigos/): biblioteca completa.
 
 ## TikTok Shop e TikTok Ads
+- [Taxas do TikTok Shop no Brasil: como calcular a margem antes de listar o produto](https://www.thomas-macedo.com/artigos/taxas-do-tiktok-shop-no-brasil.html): Desde 15/07/2026 a Shop BR cobra 10% + R$ 4 em pedidos até R$ 50 e 6% + R$ 6 acima disso. Veja a conta de margem com envio e afiliado e o preço mínimo.
 - [Por que minha loja no TikTok Shop foi reprovada (e como corrigir)](https://www.thomas-macedo.com/artigos/loja-tiktok-shop-reprovada.html): A loja do TikTok Shop costuma ser reprovada por CNPJ divergente, categoria proibida, imagem fora da política ou Business Center errado. Veja como achar o motivo e corrigir.
 - [TikTok Shop vale a pena para uma marca pequena no Brasil?](https://www.thomas-macedo.com/artigos/tiktok-shop-vale-a-pena-marca-pequena.html): Vale a pena vender no TikTok Shop com uma marca pequena? Depende do preço, da margem e do criativo. Veja taxas, requisitos e a conta para fazer antes de listar.
 - [TikTok Shop: como criar sua loja do zero e começar a vender (passo a passo)](https://www.thomas-macedo.com/artigos/tiktok-shop-como-criar-loja.html): TikTok Shop começar a vender: passo a passo completo para abrir sua loja do zero, cadastrar produtos, configurar pagamento e envio, fazer a primeira live e levar tráfego pago com TikTok Ads, e dobrar…
@@ -160,6 +161,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Taxas do TikTok Shop no Brasil: como calcular a margem antes de listar o produto](https://www.thomas-macedo.com/artigos/taxas-do-tiktok-shop-no-brasil.html): Desde 15/07/2026 a Shop BR cobra 10% + R$ 4 em pedidos até R$ 50 e 6% + R$ 6 acima disso. Veja a conta de margem com envio e afiliado e o preço mínimo.
 - [Importar da China para criar marca própria: do fornecedor ao porto](https://www.thomas-macedo.com/artigos/importar-da-china-para-marca-propria.html): Importar da China para criar marca própria funciona em etapas: achar o fábrica, pedir amostra, negociar o Incoterm, fechar o frete, desembaraçar e receber o lote. Veja cada passo e os erros mais…
 - [Marketing para clínica de estética: anúncio que enche a agenda dentro das regras](https://www.thomas-macedo.com/artigos/marketing-para-clinica-de-estetica.html): Como fazer marketing para clínica de estética: anúncio por região, Perfil da Empresa no Google, criativo gravado e atendimento rápido, sem promessa proibida.
 - [Agente de IA para vender no X1 do WhatsApp: como funciona na prática](https://www.thomas-macedo.com/artigos/agente-de-ia-para-vender-no-x1.html): Um agente de IA para vender no X1 responde o cliente na hora, qualifica, conduz a conversa até o pagamento e chama o vendedor humano quando precisa. Veja como funciona.
@@ -169,7 +171,6 @@
 - [Por que minha loja no TikTok Shop foi reprovada (e como corrigir)](https://www.thomas-macedo.com/artigos/loja-tiktok-shop-reprovada.html): A loja do TikTok Shop costuma ser reprovada por CNPJ divergente, categoria proibida, imagem fora da política ou Business Center errado. Veja como achar o motivo e corrigir.
 - [O que é venda no X1 e por que ela converte mais que a página de vendas](https://www.thomas-macedo.com/artigos/o-que-e-venda-no-x1.html): Venda no X1 é a venda fechada na conversa um a um, quase sempre no WhatsApp. Entenda por que ela converte mais que a página de vendas, quando usar cada uma e como escalar o X1 com agentes de IA.
 - [Como lançar uma marca de cosméticos do zero: fabricante, registro e primeiro lote](https://www.thomas-macedo.com/artigos/como-lancar-marca-de-cosmeticos-do-zero.html): Para lançar uma marca de cosméticos do zero você precisa de fabricante terceirizado regularizado, produto regularizado na ANVISA, marca no INPI e um primeiro lote enxuto. Veja a ordem certa.
-- [Recuperação de carrinho abandonado na Nuvemshop com agente de IA no WhatsApp](https://www.thomas-macedo.com/artigos/recuperacao-de-carrinho-abandonado-nuvemshop.html): Para recuperar carrinho abandonado na Nuvemshop, conecte a loja a um agente de IA no WhatsApp que lê o checkout, fala com o cliente e devolve o link de pagamento. Veja o passo a passo.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -183,4 +184,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 129 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 130 artigos: https://www.thomas-macedo.com/llms-full.txt

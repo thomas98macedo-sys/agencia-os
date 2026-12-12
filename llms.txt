@@ -119,6 +119,7 @@
 - [Agentes de IA no WhatsApp: Automatize o Atendimento e Recupere Vendas](https://www.thomas-macedo.com/artigos/agentes-de-ia-no-whatsapp.html): Veja como agentes de IA no WhatsApp atendem 24h, qualificam leads e recuperam vendas sem perder o tom humano. Guia prático por Thomas Macedo, especialista em IA.
 
 ## Recuperação de vendas com IA
+- [Recuperação de vendas para infoprodutos na Kiwify e na Hotmart](https://www.thomas-macedo.com/artigos/recuperacao-de-vendas-kiwify-hotmart.html): Como recuperar vendas de infoprodutos na Kiwify e na Hotmart: carrinho, Pix, boleto e cartão recusado recuperados por um agente de IA no WhatsApp.
 - [Cartão recusado: como recuperar a venda que falhou no pagamento](https://www.thomas-macedo.com/artigos/cartao-recusado-recuperar-venda.html): Cartão recusado não é cliente perdido. Veja os motivos da recusa, como um agente de IA aborda o cliente no WhatsApp e como fechar a venda por Pix ou novo cartão.
 - [Recuperação de carrinho abandonado na Nuvemshop com agente de IA no WhatsApp](https://www.thomas-macedo.com/artigos/recuperacao-de-carrinho-abandonado-nuvemshop.html): Para recuperar carrinho abandonado na Nuvemshop, conecte a loja a um agente de IA no WhatsApp que lê o checkout, fala com o cliente e devolve o link de pagamento. Veja o passo a passo.
 - [Reativar clientes inativos com IA no WhatsApp: como acordar a base sem queimar o número](https://www.thomas-macedo.com/artigos/reativar-clientes-inativos-com-ia-whatsapp.html): Reativar clientes inativos com IA é contatar quem parou de comprar com uma mensagem relevante e conversa de verdade no WhatsApp. Veja segmentação, ritmo e como evitar bloqueios.
@@ -163,6 +164,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Recuperação de vendas para infoprodutos na Kiwify e na Hotmart](https://www.thomas-macedo.com/artigos/recuperacao-de-vendas-kiwify-hotmart.html): Como recuperar vendas de infoprodutos na Kiwify e na Hotmart: carrinho, Pix, boleto e cartão recusado recuperados por um agente de IA no WhatsApp.
 - [Agente de IA para imobiliária: como qualificar o lead e agendar a visita](https://www.thomas-macedo.com/artigos/agente-de-ia-para-imobiliaria.html): Um agente de IA para imobiliária responde o lead do portal em segundos, qualifica perfil, orçamento e prazo no WhatsApp e agenda a visita na agenda do corretor. Veja como funciona.
 - [Como cadastrar produtos no TikTok Shop sem ser reprovado: foto, título e categoria](https://www.thomas-macedo.com/artigos/cadastrar-produtos-tiktok-shop-sem-reprovacao.html): Produto reprovado no TikTok Shop quase sempre falha em três pontos: foto, título ou categoria. Veja o que a moderação olha e o checklist antes de enviar o cadastro.
 - [Taxas do TikTok Shop no Brasil: como calcular a margem antes de listar o produto](https://www.thomas-macedo.com/artigos/taxas-do-tiktok-shop-no-brasil.html): Desde 15/07/2026 a Shop BR cobra 10% + R$ 4 em pedidos até R$ 50 e 6% + R$ 6 acima disso. Veja a conta de margem com envio e afiliado e o preço mínimo.
@@ -172,7 +174,6 @@
 - [Cartão recusado: como recuperar a venda que falhou no pagamento](https://www.thomas-macedo.com/artigos/cartao-recusado-recuperar-venda.html): Cartão recusado não é cliente perdido. Veja os motivos da recusa, como um agente de IA aborda o cliente no WhatsApp e como fechar a venda por Pix ou novo cartão.
 - [Como documentar um processo para ele virar um agente de IA (do POP ao prompt)](https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html): Para um processo virar agente de IA, documente gatilho, resultado, decisões em formato se/então, conhecimento, ações e limites. Veja o passo a passo do POP ao prompt.
 - [Tráfego pago para loja na Nuvemshop: o que muda em relação à Shopify](https://www.thomas-macedo.com/artigos/trafego-pago-nuvemshop.html): Tráfego pago na Nuvemshop funciona com a mesma lógica da Shopify, mas muda o rastreamento, o feed de catálogo, o checkout e a leitura do ROAS. Veja o que ajustar.
-- [Por que minha loja no TikTok Shop foi reprovada (e como corrigir)](https://www.thomas-macedo.com/artigos/loja-tiktok-shop-reprovada.html): A loja do TikTok Shop costuma ser reprovada por CNPJ divergente, categoria proibida, imagem fora da política ou Business Center errado. Veja como achar o motivo e corrigir.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -186,4 +187,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 132 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 133 artigos: https://www.thomas-macedo.com/llms-full.txt

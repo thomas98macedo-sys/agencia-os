@@ -89,6 +89,7 @@
 - [Por que o Criativo é o que Mais Vende — Anúncios de Alta Estética](https://www.thomas-macedo.com/artigos/criativos-de-alta-estetica.html): Criativos de alta estética vendem mais: veja como roteiro, gravação e edição transformam anúncios em resultado. Por Thomas Macedo, especialista em tráfego.
 
 ## Agentes de IA e automação
+- [Agente de IA para escritório de advocacia: triagem sem dar parecer jurídico](https://www.thomas-macedo.com/artigos/agente-de-ia-para-escritorio-de-advocacia.html): Agente de IA para escritório de advocacia faz a triagem no WhatsApp, coleta os dados do caso e agenda a consulta, sem dar parecer jurídico. Veja como montar com segurança.
 - [Agente de IA para imobiliária: como qualificar o lead e agendar a visita](https://www.thomas-macedo.com/artigos/agente-de-ia-para-imobiliaria.html): Um agente de IA para imobiliária responde o lead do portal em segundos, qualifica perfil, orçamento e prazo no WhatsApp e agenda a visita na agenda do corretor. Veja como funciona.
 - [Como documentar um processo para ele virar um agente de IA (do POP ao prompt)](https://www.thomas-macedo.com/artigos/como-documentar-processo-para-agente-de-ia.html): Para um processo virar agente de IA, documente gatilho, resultado, decisões em formato se/então, conhecimento, ações e limites. Veja o passo a passo do POP ao prompt.
 - [Agentes de IA que trabalham sozinhos: como montar uma operação 24 horas](https://www.thomas-macedo.com/artigos/agentes-de-ia-operacao-24-horas.html): Uma operação 24h com agentes de IA exige gatilho, ferramentas, limites, handoff humano e monitoramento. Veja como montar uma que roda sozinha sem perder o controle.
@@ -169,6 +170,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Agente de IA para escritório de advocacia: triagem sem dar parecer jurídico](https://www.thomas-macedo.com/artigos/agente-de-ia-para-escritorio-de-advocacia.html): Agente de IA para escritório de advocacia faz a triagem no WhatsApp, coleta os dados do caso e agenda a consulta, sem dar parecer jurídico. Veja como montar com segurança.
 - [Meta Ads para lançar um produto novo sem histórico de pixel](https://www.thomas-macedo.com/artigos/meta-ads-produto-novo-sem-historico-de-pixel.html): Dá para lançar um produto no Meta Ads com o pixel zerado. Veja o rastreamento que vem antes, qual evento otimizar, a estrutura de campanha e os criativos para as primeiras vendas.
 - [Afiliados do TikTok Shop: como fazer creators venderem o seu produto](https://www.thomas-macedo.com/artigos/afiliados-tiktok-shop.html): Afiliados do TikTok Shop são creators que divulgam seu produto em vídeo e live e ganham comissão por venda. Veja comissão, amostra, colaboração aberta ou direcionada e a conta de margem.
 - [X1 com IA ou vendedor humano: quando usar cada um](https://www.thomas-macedo.com/artigos/x1-com-ia-ou-vendedor-humano.html): Use IA no X1 para responder na hora, qualificar e fechar vendas simples. Use vendedor humano em venda complexa, negociação e cliente sensível. Veja como dividir.
@@ -178,7 +180,6 @@
 - [Agente de IA para imobiliária: como qualificar o lead e agendar a visita](https://www.thomas-macedo.com/artigos/agente-de-ia-para-imobiliaria.html): Um agente de IA para imobiliária responde o lead do portal em segundos, qualifica perfil, orçamento e prazo no WhatsApp e agenda a visita na agenda do corretor. Veja como funciona.
 - [Como cadastrar produtos no TikTok Shop sem ser reprovado: foto, título e categoria](https://www.thomas-macedo.com/artigos/cadastrar-produtos-tiktok-shop-sem-reprovacao.html): Produto reprovado no TikTok Shop quase sempre falha em três pontos: foto, título ou categoria. Veja o que a moderação olha e o checklist antes de enviar o cadastro.
 - [Taxas do TikTok Shop no Brasil: como calcular a margem antes de listar o produto](https://www.thomas-macedo.com/artigos/taxas-do-tiktok-shop-no-brasil.html): Desde 15/07/2026 a Shop BR cobra 10% + R$ 4 em pedidos até R$ 50 e 6% + R$ 6 acima disso. Veja a conta de margem com envio e afiliado e o preço mínimo.
-- [Importar da China para criar marca própria: do fornecedor ao porto](https://www.thomas-macedo.com/artigos/importar-da-china-para-marca-propria.html): Importar da China para criar marca própria funciona em etapas: achar o fábrica, pedir amostra, negociar o Incoterm, fechar o frete, desembaraçar e receber o lote. Veja cada passo e os erros mais…
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -192,4 +193,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 138 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 139 artigos: https://www.thomas-macedo.com/llms-full.txt

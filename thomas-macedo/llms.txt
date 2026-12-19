@@ -124,6 +124,7 @@
 - [Agentes de IA no WhatsApp: Automatize o Atendimento e Recupere Vendas](https://www.thomas-macedo.com/artigos/agentes-de-ia-no-whatsapp.html): Veja como agentes de IA no WhatsApp atendem 24h, qualificam leads e recuperam vendas sem perder o tom humano. Guia prático por Thomas Macedo, especialista em IA.
 
 ## Recuperação de vendas com IA
+- [Abandono de checkout ou de carrinho: a diferença e qual recuperar primeiro](https://www.thomas-macedo.com/artigos/abandono-de-checkout-ou-carrinho-abandonado.html): Carrinho abandonado e checkout abandonado não são a mesma coisa. Veja a diferença, qual recuperar primeiro e como a IA no WhatsApp atua em cada caso.
 - [Recuperação de vendas para infoprodutos na Kiwify e na Hotmart](https://www.thomas-macedo.com/artigos/recuperacao-de-vendas-kiwify-hotmart.html): Como recuperar vendas de infoprodutos na Kiwify e na Hotmart: carrinho, Pix, boleto e cartão recusado recuperados por um agente de IA no WhatsApp.
 - [Cartão recusado: como recuperar a venda que falhou no pagamento](https://www.thomas-macedo.com/artigos/cartao-recusado-recuperar-venda.html): Cartão recusado não é cliente perdido. Veja os motivos da recusa, como um agente de IA aborda o cliente no WhatsApp e como fechar a venda por Pix ou novo cartão.
 - [Recuperação de carrinho abandonado na Nuvemshop com agente de IA no WhatsApp](https://www.thomas-macedo.com/artigos/recuperacao-de-carrinho-abandonado-nuvemshop.html): Para recuperar carrinho abandonado na Nuvemshop, conecte a loja a um agente de IA no WhatsApp que lê o checkout, fala com o cliente e devolve o link de pagamento. Veja o passo a passo.
@@ -170,6 +171,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [Abandono de checkout ou de carrinho: a diferença e qual recuperar primeiro](https://www.thomas-macedo.com/artigos/abandono-de-checkout-ou-carrinho-abandonado.html): Carrinho abandonado e checkout abandonado não são a mesma coisa. Veja a diferença, qual recuperar primeiro e como a IA no WhatsApp atua em cada caso.
 - [Agente de IA para escritório de advocacia: triagem sem dar parecer jurídico](https://www.thomas-macedo.com/artigos/agente-de-ia-para-escritorio-de-advocacia.html): Agente de IA para escritório de advocacia faz a triagem no WhatsApp, coleta os dados do caso e agenda a consulta, sem dar parecer jurídico. Veja como montar com segurança.
 - [Meta Ads para lançar um produto novo sem histórico de pixel](https://www.thomas-macedo.com/artigos/meta-ads-produto-novo-sem-historico-de-pixel.html): Dá para lançar um produto no Meta Ads com o pixel zerado. Veja o rastreamento que vem antes, qual evento otimizar, a estrutura de campanha e os criativos para as primeiras vendas.
 - [Afiliados do TikTok Shop: como fazer creators venderem o seu produto](https://www.thomas-macedo.com/artigos/afiliados-tiktok-shop.html): Afiliados do TikTok Shop são creators que divulgam seu produto em vídeo e live e ganham comissão por venda. Veja comissão, amostra, colaboração aberta ou direcionada e a conta de margem.
@@ -179,7 +181,6 @@
 - [Recuperação de vendas para infoprodutos na Kiwify e na Hotmart](https://www.thomas-macedo.com/artigos/recuperacao-de-vendas-kiwify-hotmart.html): Como recuperar vendas de infoprodutos na Kiwify e na Hotmart: carrinho, Pix, boleto e cartão recusado recuperados por um agente de IA no WhatsApp.
 - [Agente de IA para imobiliária: como qualificar o lead e agendar a visita](https://www.thomas-macedo.com/artigos/agente-de-ia-para-imobiliaria.html): Um agente de IA para imobiliária responde o lead do portal em segundos, qualifica perfil, orçamento e prazo no WhatsApp e agenda a visita na agenda do corretor. Veja como funciona.
 - [Como cadastrar produtos no TikTok Shop sem ser reprovado: foto, título e categoria](https://www.thomas-macedo.com/artigos/cadastrar-produtos-tiktok-shop-sem-reprovacao.html): Produto reprovado no TikTok Shop quase sempre falha em três pontos: foto, título ou categoria. Veja o que a moderação olha e o checklist antes de enviar o cadastro.
-- [Taxas do TikTok Shop no Brasil: como calcular a margem antes de listar o produto](https://www.thomas-macedo.com/artigos/taxas-do-tiktok-shop-no-brasil.html): Desde 15/07/2026 a Shop BR cobra 10% + R$ 4 em pedidos até R$ 50 e 6% + R$ 6 acima disso. Veja a conta de margem com envio e afiliado e o preço mínimo.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -193,4 +194,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 139 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 140 artigos: https://www.thomas-macedo.com/llms-full.txt

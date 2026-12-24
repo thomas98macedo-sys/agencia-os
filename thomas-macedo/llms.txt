@@ -15,6 +15,7 @@
 - [Todos os artigos](https://www.thomas-macedo.com/artigos/): biblioteca completa.
 
 ## TikTok Shop e TikTok Ads
+- [GMV Max no TikTok Shop: como funciona e quando ligar](https://www.thomas-macedo.com/artigos/gmv-max-tiktok-shop.html): GMV Max é a campanha automatizada do TikTok Shop que otimiza anúncios para gerar o máximo de vendas. Veja como funciona, o que você controla e quando ligar.
 - [Afiliados do TikTok Shop: como fazer creators venderem o seu produto](https://www.thomas-macedo.com/artigos/afiliados-tiktok-shop.html): Afiliados do TikTok Shop são creators que divulgam seu produto em vídeo e live e ganham comissão por venda. Veja comissão, amostra, colaboração aberta ou direcionada e a conta de margem.
 - [Como cadastrar produtos no TikTok Shop sem ser reprovado: foto, título e categoria](https://www.thomas-macedo.com/artigos/cadastrar-produtos-tiktok-shop-sem-reprovacao.html): Produto reprovado no TikTok Shop quase sempre falha em três pontos: foto, título ou categoria. Veja o que a moderação olha e o checklist antes de enviar o cadastro.
 - [Taxas do TikTok Shop no Brasil: como calcular a margem antes de listar o produto](https://www.thomas-macedo.com/artigos/taxas-do-tiktok-shop-no-brasil.html): Desde 15/07/2026 a Shop BR cobra 10% + R$ 4 em pedidos até R$ 50 e 6% + R$ 6 acima disso. Veja a conta de margem com envio e afiliado e o preço mínimo.
@@ -174,6 +175,7 @@
 - [Como escalar uma agência de marketing no Brasil: processos, IA e produção própria](https://www.thomas-macedo.com/artigos/como-escalar-agencia-de-marketing.html): Escalar uma agência não é pegar mais clientes: é entregar mais resultado com a mesma qualidade. Veja como estruturar processos, IA e produção própria para crescer sem quebrar a operação.
 
 ## Artigos recentes
+- [GMV Max no TikTok Shop: como funciona e quando ligar](https://www.thomas-macedo.com/artigos/gmv-max-tiktok-shop.html): GMV Max é a campanha automatizada do TikTok Shop que otimiza anúncios para gerar o máximo de vendas. Veja como funciona, o que você controla e quando ligar.
 - [Lançamento de marca nas redes: o plano dos primeiros 90 dias](https://www.thomas-macedo.com/artigos/lancamento-de-marca-nas-redes.html): O lançamento de uma marca nas redes funciona em três fases de 30 dias: fundação e prova, lançamento e aquisição, escala e recompra. Veja o plano completo, com TikTok Shop.
 - [Perfil da Empresa no Google (Google Meu Negócio): como aparecer no mapa da sua cidade](https://www.thomas-macedo.com/artigos/perfil-da-empresa-no-google.html): Para aparecer no mapa do Google, verifique o Perfil da Empresa, escolha a categoria certa, mantenha dados e fotos reais e responda avaliações. Veja o passo a passo.
 - [Script de vendas no X1: a conversa da saudação ao fechamento](https://www.thomas-macedo.com/artigos/script-de-vendas-no-x1.html): Script de vendas no X1 do WhatsApp em 7 etapas: saudação, descoberta, oferta, objeção e fechamento, com exemplos de mensagem e como um agente de IA conduz a conversa.
@@ -183,7 +185,6 @@
 - [Afiliados do TikTok Shop: como fazer creators venderem o seu produto](https://www.thomas-macedo.com/artigos/afiliados-tiktok-shop.html): Afiliados do TikTok Shop são creators que divulgam seu produto em vídeo e live e ganham comissão por venda. Veja comissão, amostra, colaboração aberta ou direcionada e a conta de margem.
 - [X1 com IA ou vendedor humano: quando usar cada um](https://www.thomas-macedo.com/artigos/x1-com-ia-ou-vendedor-humano.html): Use IA no X1 para responder na hora, qualificar e fechar vendas simples. Use vendedor humano em venda complexa, negociação e cliente sensível. Veja como dividir.
 - [Como lançar uma marca de roupa do zero: confecção, grade e primeira coleção](https://www.thomas-macedo.com/artigos/como-lancar-marca-de-roupa-do-zero.html): Para lançar uma marca de roupa do zero: defina nicho e peça-herói, aprove a peça-piloto com ficha técnica, feche a confecção no lote mínimo e lance uma coleção enxuta com grade curta.
-- [Publicidade médica: o que pode e o que não pode no anúncio de clínica](https://www.thomas-macedo.com/artigos/publicidade-medica-o-que-pode-anuncio-de-clinica.html): Publicidade médica é permitida, inclusive anúncio pago. Veja o que a regra do CFM libera, o que proíbe, como usar antes e depois e preço, e o que Meta e Google exigem da clínica.
 
 ## Prova social
 - Marcas que passaram pelo processo de escala com Thomas Macedo: China Link Trading, China Link na Estrada, Lincoln Fracari, Tuyo Brasil, Apex Performance, LM Woodwork, Friga Store, Laser Rosa, Relive Med Clinic, Moby Dick Santos, Texas Firearms, entre centenas de outras operações.
@@ -197,4 +198,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 143 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 144 artigos: https://www.thomas-macedo.com/llms-full.txt

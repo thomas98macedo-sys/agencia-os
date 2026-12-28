@@ -146,6 +146,7 @@
 - [Recompra e pós-venda com agentes de IA: transforme uma venda em cliente recorrente](https://www.thomas-macedo.com/artigos/recompra-e-pos-venda-com-agentes-de-ia.html): Recompra com agente de IA é uma régua automática de pós-venda no WhatsApp que fala com quem já comprou na hora certa do ciclo. Veja a régua completa, os gatilhos e a conta para montar sem contratar…
 - [Pix e boleto não pagos: como um agente de IA recupera pedidos que já estavam quase fechados](https://www.thomas-macedo.com/artigos/recuperar-pix-e-boleto-nao-pagos-com-ia.html): Pedido gerado e não pago é a venda mais fácil de recuperar. Veja as janelas reais do Pix e do boleto, a cadência que funciona, o que a mensagem deve dizer e como não cobrar quem já pagou.
 - [Como medir o resultado de um agente de recuperação de vendas (sem métrica de vaidade)](https://www.thomas-macedo.com/artigos/como-medir-agente-de-recuperacao-de-vendas.html): A única métrica que prova o resultado de um agente de recuperação de vendas é a receita incremental medida contra um grupo de controle. Veja como montar o holdout, a conta do ROI líquido e os 7…
+- [Recuperação de vendas na Shopify pelo WhatsApp: app de disparo ou agente de IA](https://www.thomas-macedo.com/artigos/recuperacao-de-vendas-shopify-whatsapp.html)
 - [Agentes de IA para e-commerce: como recuperar vendas perdidas](https://www.thomas-macedo.com/artigos/agentes-de-ia-para-ecommerce-recuperar-vendas.html): Como agentes de IA recuperam carrinho abandonado, reengajam clientes e aumentam a recompra no e-commerce. Guia prático por Thomas Macedo.
 
 ## Atendimento X1 e vendas no WhatsApp com IA
@@ -200,4 +201,4 @@
 - LinkedIn: https://www.linkedin.com/in/thomas-macedo-23896216a/
 - LINCE Performance: https://www.linkedin.com/company/102946615/
 - Feed RSS: https://www.thomas-macedo.com/feed.xml
-- Conteúdo integral de todos os 146 artigos: https://www.thomas-macedo.com/llms-full.txt
+- Conteúdo integral de todos os 147 artigos: https://www.thomas-macedo.com/llms-full.txt
